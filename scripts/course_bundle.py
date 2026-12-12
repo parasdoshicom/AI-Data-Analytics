@@ -3,6 +3,7 @@ import argparse
 import re
 from pathlib import Path
 from zipfile import ZIP_DEFLATED, ZipFile
+from course_day_kits import build as build_day_kits
 
 COURSE = Path(__file__).resolve().parents[1] / "docs/course"
 ARCHIVE = COURSE / "offline-course.zip"
@@ -22,6 +23,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
+    build_day_kits(check=args.check)
     expected = dict(contents())
     if args.check:
         with ZipFile(ARCHIVE) as archive:

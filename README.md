@@ -1,6 +1,6 @@
 # ChatData
 
-**Taking the Maven activation course?** [Start with the course setup and student kit](https://parasdoshicom.github.io/AI-Data-Analytics/course/#setup). Open the unzipped student folder in Codex, Claude Code, or Cursor. Download each file when the lesson asks for it, or [get the whole course in one ZIP](https://parasdoshicom.github.io/AI-Data-Analytics/course/offline-course.zip).
+**Taking the Maven activation course?** [Start with the course setup and Saturday kit](https://parasdoshicom.github.io/AI-Data-Analytics/course/#setup). Open the unzipped student folder in Codex, Claude Code, or Cursor. Add [Sunday’s kit](https://parasdoshicom.github.io/AI-Data-Analytics/course/sunday-kit.zip) before Hour 5, or [get the whole course in one ZIP](https://parasdoshicom.github.io/AI-Data-Analytics/course/offline-course.zip).
 
 **Good AI answers don’t reset. Free forever.**
 
@@ -363,4 +363,4 @@ These four projects cover different parts of the work:
 
 [Open the two-day Agentic Analytics course](https://parasdoshicom.github.io/AI-Data-Analytics/course/) for the slides, synthetic datasets, before-and-after prompts, semantic-model change lab, eval suite and pilot review.
 
-For class, we recommend downloading the student kit at setup and each additional file when the lesson asks for it. If you prefer one download, [get the whole course in one ZIP](https://parasdoshicom.github.io/AI-Data-Analytics/course/offline-course.zip). Unzip it and open `course/index.html`.
+For class, download [Saturday’s kit](https://parasdoshicom.github.io/AI-Data-Analytics/course/saturday-kit.zip) at setup. Before Hour 5, add [Sunday’s kit](https://parasdoshicom.github.io/AI-Data-Analytics/course/sunday-kit.zip) to the same student folder and keep your Saturday work. If you prefer one download, [get the whole course in one ZIP](https://parasdoshicom.github.io/AI-Data-Analytics/course/offline-course.zip). Unzip it and open `course/index.html`.

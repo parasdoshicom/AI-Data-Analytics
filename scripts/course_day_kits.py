@@ -13,13 +13,29 @@ SATURDAY = {
 }
 SUNDAY_START = '''# Sunday · continue in your Saturday folder
 
-Download and unzip sunday-kit.zip into a temporary folder. Copy the contents of its student folder into the student folder you used on Saturday. Keep your existing README.md and work folder. Then open SUNDAY.md in that same project.
+Download sunday-kit.zip and keep it zipped. From your Saturday student folder run:
 
-This download adds new files only. Your approved model, handoff, response rules and other Saturday work stay in work/. If your computer asks to replace existing files, check that you are copying the contents into the Saturday folder. If you already added this kit, keep your existing files.
+```sh
+python3 add_sunday.py "/path/to/sunday-kit.zip"
+```
 
-Start Hour 5 in the live companion. Download the separate blind release only when the lesson asks for it.
+Replace the quoted path with the location of your download. On Windows use py -3 instead of python3. You can paste this instruction into Codex, Claude Code or Cursor and ask it to use the downloaded ZIP. The command adds the Sunday files and preserves everything already in your folder. Running it again is safe. If a file differs, it stops so you can compare versions.
+
+Stay in the same project and open SUNDAY.md. Your model and Saturday decisions remain in work/. Download the separate blind release when Hour 5 asks for it.
 
 '''
+SUNDAY_HANDOFF = '''
+## Continue on Sunday
+
+Download [Sunday’s kit](https://parasdoshicom.github.io/AI-Data-Analytics/course/sunday-kit.zip) and keep it zipped. In this student folder, run:
+
+```sh
+python3 add_sunday.py "/path/to/sunday-kit.zip"
+```
+
+Use the actual location of the downloaded ZIP. On Windows use py -3 instead of python3. Or ask your agent, “Run add_sunday.py with my downloaded sunday-kit.zip. Keep my Saturday work.” After it says Sunday ready, stay in this project and open SUNDAY.md for Hours 5–8.
+'''
+
 
 
 def day_contents():
@@ -34,10 +50,12 @@ def day_contents():
     if not divider:
         raise ValueError('Cannot locate the Sunday workbook boundary')
     saturday = saturday.replace('Download the student kit', 'Download saturday-kit.zip')
-    saturday += '\n## Continue on Sunday\n\nDownload sunday-kit.zip from the course setup page. Copy the contents of its student folder into this folder. Keep your work folder and README.md. Open SUNDAY.md for Hours 5–8.\n'
+    saturday = saturday.replace('November 14–15, 8 AM–noon Pacific.', 'Saturday and Sunday, 8 AM–noon Pacific.')
+    saturday += SUNDAY_HANDOFF
     sat = {'student/' + name: files[name] for name in sorted(SATURDAY)}
     sat['student/README.md'] = saturday.encode()
     sat['student/work/'] = b''
+    sat['student/add_sunday.py'] = (Path(__file__).parent / 'course_add_sunday.py').read_bytes()
     sun = {'student/' + name: value for name, value in files.items()
            if name not in SATURDAY and name != 'README.md' and not name.startswith('work/')}
     sun['student/SUNDAY.md'] = (SUNDAY_START + divider + sunday).encode()
@@ -45,6 +63,13 @@ def day_contents():
 
 
 def build(check=False):
+    helper = (Path(__file__).parent / 'course_add_sunday.py').read_bytes()
+    public_helper = COURSE / 'add_sunday.py'
+    if check:
+        if public_helper.read_bytes() != helper:
+            raise SystemExit('add_sunday.py is stale. Run python3 scripts/course_bundle.py.')
+    else:
+        public_helper.write_bytes(helper)
     for filename, entries in day_contents().items():
         path = COURSE / filename
         if check:

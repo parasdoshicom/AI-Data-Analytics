@@ -4,7 +4,7 @@ from zipfile import ZIP_DEFLATED, ZipFile
 
 COURSE = Path(__file__).resolve().parents[1] / 'docs/course'
 SATURDAY = {
-    'verify.py', 'handoff.py',
+    'verify.py', 'handoff.py', 'COURSE-GUIDE.md',
     'data/activation.csv', 'data/incidents.csv', 'data/support.csv',
     'starter/model.json', 'starter/mix-worksheet.csv', 'starter/route-review.csv',
     'starter/decision.md', 'starter/extension-example.json', 'starter/handoff-template.md',

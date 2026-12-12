@@ -21,7 +21,7 @@ python3 add_sunday.py "/path/to/sunday-kit.zip"
 
 Replace the quoted path with the location of your download. On Windows use py -3 instead of python3. You can paste this instruction into Codex, Claude Code or Cursor and ask it to use the downloaded ZIP. The command adds the Sunday files and preserves everything already in your folder. Running it again is safe. If a file differs, it stops so you can compare versions.
 
-Stay in the same project and open SUNDAY.md. Your model and Saturday decisions remain in work/. Download the separate blind release when Hour 5 asks for it.
+Stay in the same project and open SUNDAY.md. Your model and Saturday decisions remain in work/. Download the [separate blind release](https://parasdoshicom.github.io/AI-Data-Analytics/course/sunday-blind-case.zip) when Hour 5 asks for it. Sunday covers L3 Context (Hours 5–6) and L4 Loop (Hours 7–8).
 
 '''
 SUNDAY_HANDOFF = '''

@@ -363,4 +363,6 @@ These four projects cover different parts of the work:
 
 [Open the two-day Agentic Analytics course](https://parasdoshicom.github.io/AI-Data-Analytics/course/) for the slides, synthetic datasets, before-and-after prompts, semantic-model change lab, eval suite and pilot review.
 
+Saturday covers L1 Person (Hours 1–2) and L2 Agent (Hours 3–4). Sunday covers L3 Context (Hours 5–6) and L4 Loop (Hours 7–8). All eight hours follow one activation case.
+
 For class, download [Saturday’s kit](https://parasdoshicom.github.io/AI-Data-Analytics/course/saturday-kit.zip) at setup. Before Hour 5, add [Sunday’s kit](https://parasdoshicom.github.io/AI-Data-Analytics/course/sunday-kit.zip) with `python3 add_sunday.py "/path/to/sunday-kit.zip"` from your Saturday student folder. The command preserves existing files. If you prefer one download, [get the whole course in one ZIP](https://parasdoshicom.github.io/AI-Data-Analytics/course/offline-course.zip). Unzip it and open `course/index.html`.

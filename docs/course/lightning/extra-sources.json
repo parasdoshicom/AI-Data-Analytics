@@ -1,0 +1,137 @@
+[
+  {
+    "hour": 1,
+    "title": "Frame the decision before the analysis",
+    "lesson": "3 Things Data Professionals Should Never Outsource to AI",
+    "page": 6,
+    "url": "https://www.insightextractor.com/p/session-slide-and-recording-3-things",
+    "image": "1-judgment.webp",
+    "transcript": "Write the owner, deadline, two actions, evidence needed and reason to reopen. For activation, the agent prepares the evidence; Engineering owns the release decision."
+  },
+  {
+    "hour": 1,
+    "title": "Start something useful",
+    "lesson": "Future-Proof Your Data Career \u00b7 December",
+    "page": 12,
+    "url": "https://www.insightextractor.com/p/slides-and-recording-future-proof-a1e",
+    "image": "1-career.webp",
+    "transcript": "Ask which recurring decision needs better evidence. Build around one trusted metric and agree who will review it. This is the job you choose in work/decision.md."
+  },
+  {
+    "hour": 1,
+    "title": "What do we mean by an agent?",
+    "lesson": "What to Build First \u00b7 December",
+    "page": 4,
+    "url": "https://www.insightextractor.com/p/slides-and-recording-agentic-analytics-11e",
+    "image": "1-agent.webp",
+    "transcript": "An agent does a defined job using instructions and tools. In this course it reads your files, runs a calculation and drafts a recommendation. You decide what it may do with that recommendation."
+  },
+  {
+    "hour": 2,
+    "title": "Set the trust threshold before AI answers",
+    "lesson": "3 Things Data Professionals Should Never Outsource to AI",
+    "page": 9,
+    "url": "https://www.insightextractor.com/p/session-slide-and-recording-3-things",
+    "image": "2-trust.webp",
+    "transcript": "Check the definition, source, reconciliation and claim. A correct activation rate does not establish that R17 caused it. Before opening more evidence, write what would change your advice to Engineering."
+  },
+  {
+    "hour": 3,
+    "title": "Context, validation and proof",
+    "lesson": "Build 3 AI Harnesses for Trustworthy Analytics",
+    "page": 3,
+    "url": "https://www.insightextractor.com/p/session-slide-and-recording-build",
+    "image": "3-harness.webp",
+    "transcript": "Context tells the agent what the number means. Validation checks its calculation and claim. Proof lets another analyst inspect the work. Your model, verifier and saved handoff do those three jobs."
+  },
+  {
+    "hour": 3,
+    "title": "Make one useful agent reusable",
+    "lesson": "What to Build First \u00b7 August",
+    "page": 12,
+    "url": "https://www.insightextractor.com/p/session-slide-and-recording-agentic",
+    "image": "3-reuse.webp",
+    "transcript": "Save the working process, keep one shared version and attach the metric definition. A colleague should be able to reopen the activation brief without your chat. Test that handoff before adding more features."
+  },
+  {
+    "hour": 4,
+    "title": "Decide what stays with you",
+    "lesson": "3 Things Data Professionals Should Never Outsource to AI",
+    "page": 12,
+    "url": "https://www.insightextractor.com/p/session-slide-and-recording-3-things",
+    "image": "4-judgment.webp",
+    "transcript": "Delegate calculation and drafting. Keep the decision, trust threshold and approval with named people. Turn that boundary into the answer, clarify, review and refuse rules you test this hour."
+  },
+  {
+    "hour": 5,
+    "title": "Improve the system with evidence",
+    "lesson": "Future-Proof Your Data Career \u00b7 December",
+    "page": 13,
+    "url": "https://www.insightextractor.com/p/slides-and-recording-future-proof-a1e",
+    "image": "5-feedback.webp",
+    "transcript": "Use stakeholder feedback to refine the question, correct source selection and turn a recurring failure into a reusable check. The import ticket is not finished when someone says fixed. Save the check that the next release must pass."
+  },
+  {
+    "hour": 6,
+    "title": "Stop teaching the company twice",
+    "lesson": "Assess Your AI, Data & Analytics Capabilities",
+    "page": 6,
+    "url": "https://www.insightextractor.com/p/session-slide-and-recording-assess",
+    "image": "6-context.webp",
+    "transcript": "Shared context includes metric definitions, business rules, ownership and evidence. Growth and Finance may need different versions. Preserve the old calculation and make the proposed change reviewable."
+  },
+  {
+    "hour": 6,
+    "title": "Where does shared context break?",
+    "lesson": "Assess Your AI, Data & Analytics Capabilities",
+    "page": 11,
+    "url": "https://www.insightextractor.com/p/session-slide-and-recording-assess",
+    "image": "6-gaps.webp",
+    "transcript": "Look for missing definitions, conflicting sources, unclear ownership and absent review. Before releasing the candidate model, ask which of these gaps would stop another team from trusting it."
+  },
+  {
+    "hour": 7,
+    "title": "What counts as the same answer?",
+    "lesson": "What to Build First \u00b7 August",
+    "page": 7,
+    "url": "https://www.insightextractor.com/p/session-slide-and-recording-agentic",
+    "image": "7-repeat.webp",
+    "transcript": "The wording can vary; the population, calculation and recommended action should not. Compare repeated activation answers with a signed reference, and review the actual prose as well as the scored fields."
+  },
+  {
+    "hour": 7,
+    "title": "Count trusted answers",
+    "lesson": "Assess Your AI, Data & Analytics Capabilities",
+    "page": 14,
+    "url": "https://www.insightextractor.com/p/session-slide-and-recording-assess",
+    "image": "7-measure.webp",
+    "transcript": "Count whether the right definition was used, evidence was sufficient, and corrections improved later answers. A high score is useful only when its cases represent the decisions you will ask the agent to make."
+  },
+  {
+    "hour": 8,
+    "title": "Count the cost of running and maintaining it",
+    "lesson": "Control Costs as Usage Grows \u00b7 December 9",
+    "page": 4,
+    "url": "lightning/costs-dec9.pdf",
+    "image": "8-cost.webp",
+    "transcript": "The bill includes model calls, data compute, coding tools and people maintaining definitions and checks. For your activation pilot, estimate the whole weekly cost before promising time savings. You do not need Snowflake for this lab."
+  },
+  {
+    "hour": 8,
+    "title": "Fix the cost that actually adds up",
+    "lesson": "Control Costs as Usage Grows \u00b7 December 9",
+    "page": 6,
+    "url": "lightning/costs-dec9.pdf",
+    "image": "8-saving.webp",
+    "transcript": "Save reviewed SQL for recurring questions, reuse results only while fresh, trim irrelevant context and automate stable checks. Choose one cost to reduce without weakening the checks your pilot needs."
+  },
+  {
+    "hour": 8,
+    "title": "Expand who benefits from your work",
+    "lesson": "Future-Proof Your Data Career \u00b7 December",
+    "page": 14,
+    "url": "https://www.insightextractor.com/p/slides-and-recording-future-proof-a1e",
+    "image": "8-ambition.webp",
+    "transcript": "Let colleagues ask and investigate, connect the brief to follow-up, and agree who reviews outcomes. Expansion means a new owner and a clear scope, not permission for every team to use every answer."
+  }
+]
